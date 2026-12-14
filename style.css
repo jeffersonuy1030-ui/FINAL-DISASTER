@@ -1,4 +1,13 @@
-
+.login-btn {
+    display: black;
+    text-align: center;
+    background: blue;
+    color: white;
+    padding: 12px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
 * {
     margin: 0;
     padding: 0;
